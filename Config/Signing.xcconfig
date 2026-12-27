@@ -1,0 +1,8 @@
+// Everyone who builds Frases signs it with their own Apple account. Either pick your team in Xcode, or put
+// DEVELOPMENT_TEAM = <your team id> in a file called Local.xcconfig next to this one. Git ignores that file.
+DEVELOPMENT_TEAM =
+
+// Apple lets only one team use an app id, so each team gets its own.
+PRODUCT_BUNDLE_IDENTIFIER = io.github.victorfrangov.frases$(DEVELOPMENT_TEAM)
+
+#include? "Local.xcconfig"

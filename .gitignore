@@ -1,0 +1,12 @@
+# Too big for git (133 MB). Get it with tools/get_deck.sh.
+App/Resources/deck.sqlite
+
+# Your own signing settings.
+Config/Local.xcconfig
+
+build/
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+.DS_Store
