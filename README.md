@@ -5,7 +5,7 @@ A free iPhone app for learning Spanish from 9,263 real sentences, each one read 
 You see a sentence with one word missing, and its English translation. Think of the word, check it, and say how well
 you knew it. Frases decides when to show it again. It works offline, with no account, no ads and no tracking.
 
-**[Website](https://frases-site.vercel.app)** · **[Download Frases.ipa](https://github.com/victorfrangov/frases-app/releases/latest/download/Frases.ipa)**
+**[Website](https://frases.casa)** · **[Download Frases.ipa](https://github.com/victorfrangov/frases-app/releases/latest/download/Frases.ipa)**
 
 <img src="docs/images/study.webp" width="200" alt="The study screen, with a Spanish sentence that has a word missing"> <img src="docs/images/answer.webp" width="200" alt="The answer, highlighted in yellow, above four buttons: Again, Hard, Good and Easy"> <img src="docs/images/browse.webp" width="200" alt="The list of all sentences, with the word each one teaches highlighted"> <img src="docs/images/stats.webp" width="200" alt="Charts of the sentences seen so far and the cards coming back">
 
