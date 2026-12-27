@@ -12,4 +12,4 @@ mkdir -p "$BUILD/Payload" build
 mv "$BUILD/Frases.xcarchive/Products/Applications/Frases.app" "$BUILD/Payload/"
 (cd "$BUILD" && zip -qry Frases.ipa Payload)
 mv "$BUILD/Frases.ipa" build/Frases.ipa
-echo "Built build/Frases.ipa ($(du -h build/Frases.ipa | cut -f1 | tr -d ' ')). Sign it before installing."
+echo "Built build/Frases.ipa ($(( $(stat -f %z build/Frases.ipa) / 1000000 )) MB). Sign it before installing."
